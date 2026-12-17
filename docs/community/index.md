@@ -47,7 +47,7 @@ Check out what's new in the [Release register](../docs/topic-releases/index.md)
 Product Responsible
 </figure>
 <figure markdown="markdown" className="md-post__authors">
-![Richard Hagen](../images/radix-richard-hagen.jpg)
+![Richard Hagen](../images/radix-richard.jpg)
 
 **Richard Hagen**
 
