@@ -289,6 +289,10 @@ Submodules is a native git feature which enables git repositories within other g
 
 ## Vulnerability scanning
 
+Component and job images are scanned with Trivy after each deployment and on a daily schedule. Results are shown in the web console and are available through the Radix CLI.
+
+[Doc](../docs/topic-vulnerabilities/index.md) - [Radix CLI](../docs/topic-radix-cli/index.md#get-vulnearbility-scan-reports)
+
 ## Web console (dashboard)
 
 [Radix Web Console](https://console.radix.equinor.com/)
