@@ -43,7 +43,7 @@ The table below shows current availability for each feature.
 | Feature | Playground | Platform 1/2/3 |
 | --- | --- | --- |
 | [Configuration Item](../../docs/topic-releases/index.md#2022-11-10-configuration-item-replaces-wbs-and-owner-and-is-now-mandatory) | ⚪ Optional | ✅ Required |
-| [Administrators](../../docs/topic-releases/index.md#2022-09-01-select-radix-application-administrator-group-by-name) | ⚪ Optional | ✅ Required |
+| [Administrators](../registering-app/index.md#administrators) | ⚪ Optional | ✅ Required |
 | [Auto cleanup (lifecycle policy)](../uptime/index.md#automatic-cleanup-in-playground-cluster) | ✅ Enforced | ⚪ Not enforced |
 | [Certificate automation](../../radix-config/index.md#dnsexternalalias) | ❌ Unavailable | ✅ Available |
 | [EasyAuth](../../guides/easyauth/index.md) | ✅ Available | ❌ Unavailable |
