@@ -16,6 +16,14 @@ Here is an example of how a new application registration could look like
 The **Configuration Item** and **Administrators** fields are optional in the Playground cluster.
 :::
 
+## Administrators
+
+The **Administrators** field takes one or more Microsoft Entra ID groups. Members of these groups get the [Radix Application Admin role](../../docs/topic-security/index.md#radix-application-admin-role) and can view and change everything about the application. Start typing a group name and pick it from the drop-down list.
+
+Radix only accepts groups here, not individual users or email addresses. If you don't have a suitable group, create one in the Equinor self-service portal at [ans.equinor.com](https://ans.equinor.com): choose **Azure**, then **Microsoft Entra ID Group**, then **Create new Entra ID group**. Pick a group you're a member of yourself, otherwise you lose administrator access to the application once it's registered.
+
+In the Playground cluster you can leave the field empty, but that doesn't make the application private to you. Every Radix Playground user can then administer it. Add a group when you want to limit who can change the application. The production zones require at least one group.
+
 ## Deploy key
 
 When registering the application, Radix will create a **Deploy key** for the GitHub repository. This key is used to read the `radixconfig.yaml` file and other files in the repository, and it is not used for writing to the repository.
