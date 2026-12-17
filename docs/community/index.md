@@ -40,14 +40,14 @@ Check out what's new in the [Release register](../docs/topic-releases/index.md)
 <div className="grid" markdown="markdown">
 
 <figure markdown="markdown" className="md-post__authors">
-![Jonas Peter Sørensen](../images/radix-jonas-sorensen.jpg)
+![Inge-knudsen](../images/radix-inge-knudsen.jpg)
 
-**Jonas Peter Sørensen**
+**Inge Knudsen**
 
 Product Responsible
 </figure>
 <figure markdown="markdown" className="md-post__authors">
-![Richard Hagen](../images/radix-richard.jpg)
+![Richard Hagen](../images/radix-richard-hagen.jpg)
 
 **Richard Hagen**
 
@@ -81,6 +81,19 @@ Team Leader
 
 Developer
 </figure>
+<figure markdown="markdown" className="md-post__authors">
+![Yohannes](../images/radix-yohannes.jpg)
 
+**Yohannes Dawit Kassaye**
+
+Developer
+</figure>
+<figure markdown="markdown" className="md-post__authors">
+![Yohannes](../images/radix-kristin.jpg)
+
+**Kristin Pettersen**
+
+Developer
+</figure>
 </div>
 
