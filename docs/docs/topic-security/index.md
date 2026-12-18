@@ -17,7 +17,7 @@ Each Radix application has a list of AD groups whose members are granted the Rad
 Users with this role can view and modify all attributes of a Radix applications, including, but not limited to, 
 the application's configuration, environment variables, and secrets.
 
-Administrators are always Microsoft Entra ID groups; Radix doesn't support granting the role to individual users. You set the groups in the **Administrators** field when you [register the application](../../start/registering-app/index.md#administrators). In the Playground cluster the field is optional, and an application without administrator groups can be administered by every Radix Playground user.
+Administrators are always Microsoft Entra ID groups, either security groups or Microsoft 365 groups such as a Teams team or an Outlook group; Radix doesn't support granting the role to individual users. You set the groups in the **Administrators** field when you [register the application](../../start/registering-app/index.md#administrators). In the Playground cluster the field is optional, and an application without administrator groups can be administered by every Radix Playground user.
 
 #### Radix Application Reader Role
 Similar to the Radix Application Admin role, each Radix application has a list of AD groups whose members are granted the 

@@ -18,7 +18,7 @@ The **Configuration Item** and **Administrators** fields are optional in the Pla
 
 ## Administrators
 
-The **Administrators** field takes one or more Microsoft Entra ID groups. Members of these groups get the [Radix Application Admin role](../../docs/topic-security/index.md#radix-application-admin-role) and can view and change everything about the application. Start typing a group name and pick it from the drop-down list.
+The **Administrators** field takes one or more Microsoft Entra ID groups. Both security groups and Microsoft 365 groups work, so you can use an existing Teams team or Outlook group. Members of these groups get the [Radix Application Admin role](../../docs/topic-security/index.md#radix-application-admin-role) and can view and change everything about the application. Start typing a group name and pick it from the drop-down list.
 
 Radix only accepts groups here, not individual users or email addresses. If you don't have a suitable group, create one in the Equinor self-service portal at [ans.equinor.com](https://ans.equinor.com): choose **Azure**, then **Microsoft Entra ID Group**, then **Create new Entra ID group**. Pick a group you're a member of yourself, otherwise you lose administrator access to the application once it's registered.
 
