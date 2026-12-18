@@ -246,6 +246,13 @@ figure img {
 	margin-bottom: 1rem;
 	display: block;
 }
+/* Team photos: beat Docusaurus' `.img_ev3q { height: auto }` so portrait photos
+   are cropped to the same square as the rest and captions line up. */
+figure.md-post__authors img {
+	height: 300px;
+	object-fit: cover;
+	object-position: center top;
+}
 figure strong {
 	display: block;
 }

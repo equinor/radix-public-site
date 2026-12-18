@@ -89,7 +89,7 @@ Developer
 Developer
 </figure>
 <figure markdown="markdown" className="md-post__authors">
-![Yohannes](../images/radix-kristin.jpg)
+![Kristin Pettersen](../images/radix-kristin.jpg)
 
 **Kristin Pettersen**
 
