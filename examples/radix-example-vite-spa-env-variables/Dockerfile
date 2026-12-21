@@ -14,7 +14,7 @@ COPY . ./
 
 RUN npm run build
 
-FROM nginxinc/nginx-unprivileged:stable-alpine
+FROM nginx/nginx-unprivileged:stable-alpine
 COPY --chown=101 --from=build /app/dist /usr/share/nginx/html
 
 COPY --chmod=755 ./100-inject-envvars.sh /docker-entrypoint.d/100-inject-envvars.sh
