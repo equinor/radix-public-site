@@ -107,6 +107,8 @@ When you are ready to commit, register your application in any of the Radix Plat
 
 Radix Playground enforces a stricter lifecycle policy to make sure everybody shares the resources and to avoid unattended applications using unnecessary resources.
 
-Radix stops any application that nobody has **deployed** or **restarted** in the last `7 days`.
+Radix stops any application that nobody has **deployed** or **restarted** in the last `14 days`.
 
-After a further `21 days` of inactivity, Radix **deletes** all stopped applications.
+After a further `21 days` of inactivity, Radix **deletes** all stopped applications. This also applies to applications that were registered but never successfully deployed.
+
+The application overview page in the Radix Web Console shows a notice with the current thresholds for the cluster you're using.
