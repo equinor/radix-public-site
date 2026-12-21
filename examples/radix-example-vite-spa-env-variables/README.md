@@ -64,7 +64,7 @@ COPY . ./
 
 RUN npm run build
 
-FROM nginxinc/nginx-unprivileged:stable-alpine
+FROM nginx/nginx-unprivileged:stable-alpine
 COPY --chown=101 --from=build /app/dist /usr/share/nginx/html
 
 COPY ./nginx.conf /etc/nginx/conf.d/default.conf
