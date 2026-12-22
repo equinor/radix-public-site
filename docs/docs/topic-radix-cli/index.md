@@ -166,9 +166,14 @@ An option `job` of commands `create`, `get logs` is replaced with `pipeline-job`
     ```shell
     rx restart pipeline-job --application your-app-name --job radix-pipeline-20231019122020-mhwif
     ```
-* Get list of pipeline jobs for a Radix application. `jq` helps to filter returned `json` output
+* Get pipeline jobs for a Radix application:
     ```shell
-    rx get application -a your-app-name | jq -r '.jobs'
+    rx get pipeline-job --application your-app-name
+    ```
+### Get environments
+* Get the environments for a Radix application:
+    ```shell
+    rx get environment --application your-app-name
     ```
 ### Log
 * Get log of a Radix application component. Each log line will be prefixed with a name of the replica, which sent it
